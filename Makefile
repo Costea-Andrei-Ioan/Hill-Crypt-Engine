@@ -4,7 +4,7 @@ CFLAGS = -Wall -Wextra -std=c99 -Iinclude
 LDFLAGS = -lm
 TARGET = hillcli
 
-SRCDIR = source
+SRCDIR = src
 OBJDIR = obj
 INCDIR = include
 
