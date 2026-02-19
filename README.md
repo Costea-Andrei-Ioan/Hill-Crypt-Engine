@@ -24,7 +24,9 @@ The memory management uses dynamic allocation for matrices, strings and vectors 
 
 ## How to run
 compile using the Makefile: make build
+
 run for encryption: ./hillcli -e -i input_file_path -k key_file_path -o output_file_path
+
 run for decrytion: ./hillcli -d -i input_file_path -k key_file_path -o output_file_path
 
 The files in the tests folder can be used for testing.
