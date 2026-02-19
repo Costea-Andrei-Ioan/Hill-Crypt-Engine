@@ -1,0 +1,21 @@
+Hill-Crypt-Engine
+------------------------------------------------------
+The Hill cipher is a polyalphabetic substitution cipher based on linear algebra. 
+It was invented by Lester S. Hill in 1929 and was the first polyalphabetic cipher 
+in which it was practical to operate on more than three symbols at once!
+
+This implementation uses a custom MOD 67 alphabet, which includes:
+1. Uppercase letters (A-Z)
+2. Lowercase letters (a-z)
+3. Numeric digits (0123456789)
+4. Special symbols like space, period, comma, and exclamation marks.
+
+MATHEMATICAL CONSTRAINTS:
+To decrypt successfully, the encryption matrix must be invertible modulo 67. 
+This requires the determinant to be non-zero and not a multiple of 67. 
+Since 67 is a prime number, this condition is easily satisfied by most matrices.
+
+TESTING DATA:
+- Special Chars: Hello, World! Does it work? Yes, it does.
+
+END OF TEST FILE.
